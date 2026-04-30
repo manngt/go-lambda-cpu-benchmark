@@ -1,0 +1,40 @@
+# Ignore build artifacts
+bootstrap
+*.zip
+lambda-function.zip
+
+# Ignore Go build cache
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Dependency directories
+vendor/
+
+# Go workspace file
+go.work
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Terraform files (if developer adds them locally)
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
